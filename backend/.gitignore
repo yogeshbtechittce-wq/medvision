@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-log.txt
+.tox
+.coverage
+.cache
+.pytest_cache/
+
+# Local databases & media uploads
+media/
+*.db
+*.sqlite3

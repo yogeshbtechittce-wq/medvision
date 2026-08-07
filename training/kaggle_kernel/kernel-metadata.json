@@ -1,0 +1,21 @@
+{
+  "id": "yogesh8888/medvision-training",
+  "title": "medvision-training",
+  "code_file": "train.py",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "masoudnickparvar/brain-tumor-mri-dataset",
+    "alifatahi/multi-class-neurological-disorder-mcnd-dataset",
+    "afridirahman/brain-stroke-ct-image-dataset",
+    "paultimothymooney/chest-xray-pneumonia",
+    "tawsifurrahman/tuberculosis-tb-chest-xray-dataset",
+    "andrewmvd/ocular-disease-recognition-odir5k",
+    "tanlikesmath/diabetic-retinopathy-resized",
+    "mitangshu11/brain-stroke-mri-images",
+    "andrewmvd/retinal-disease-classification"
+  ]
+}

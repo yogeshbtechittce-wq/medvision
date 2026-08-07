@@ -1,0 +1,18 @@
+{
+  "id": "yogesh8888/medvision-focused-12-class-retraining",
+  "title": "MedVision Focused 12-Class Retraining",
+  "code_file": "kaggle_retrain_12.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "masoudnickparvar/brain-tumor-mri-dataset",
+    "paultimothymooney/chest-xray-pneumonia",
+    "tawsifurrahman/tuberculosis-tb-chest-xray-dataset",
+    "andrewmvd/ocular-disease-recognition-odir5k"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

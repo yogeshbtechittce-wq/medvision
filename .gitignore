@@ -1,0 +1,48 @@
+# Python / Backend
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-log.txt
+.tox
+.coverage
+.cache
+.pytest_cache/
+backend/media/
+backend/db.sqlite3
+
+# Large Model Checkpoints (Ignore to bypass GitHub 100MB file limit)
+processed_data/
+*.pth
+*.tar.gz
+*.zip
+
+# Local training datasets / upload bundles (trained on Kaggle — do not keep locally)
+training/data/
+training/data_extra/
+training/data_large/
+training/kaggle_custom_data/
+training/kaggle_upload/
+training/**/__pycache__/
+
+# Generated runtime outputs
+backend/media/
+validation_data/
+
+# Next.js / Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build
+frontend/.env.local
+frontend/.env.production.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# OS Files
+.DS_Store
+Thumbs.db

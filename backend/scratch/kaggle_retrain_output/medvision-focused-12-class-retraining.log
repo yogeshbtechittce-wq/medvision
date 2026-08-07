@@ -1,0 +1,24 @@
+[{"stream_name":"stdout","time":14.928814923000001,"data":"Device: cuda\n"}
+,{"stream_name":"stdout","time":14.929659254,"data":"\n"}
+,{"stream_name":"stdout","time":14.929682044,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":14.92968603,"data":"Training chest: ['Normal', 'Pneumonia', 'Tuberculosis']\n"}
+,{"stream_name":"stdout","time":14.92968896,"data":"======================================================================\n"}
+,{"stream_name":"stderr","time":14.929913614,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":14.929936068,"data":"  File \"/kaggle/src/script.py\", line 399, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":14.930146347,"data":"    main()\n"}
+,{"stream_name":"stderr","time":14.930229255,"data":"  File \"/kaggle/src/script.py\", line 388, in main\n"}
+,{"stream_name":"stderr","time":14.930433578,"data":"    paths, labels = collector()\n"}
+,{"stream_name":"stderr","time":14.93058736,"data":"                    ^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":14.930598481,"data":"  File \"/kaggle/src/script.py\", line 162, in collect_chest\n"}
+,{"stream_name":"stderr","time":14.930765053,"data":"    pneumonia_root = find_dataset(\"chest\", \"xray\", \"pneumonia\")\n"}
+,{"stream_name":"stderr","time":14.930930164,"data":"                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":14.930936352,"data":"  File \"/kaggle/src/script.py\", line 87, in find_dataset\n"}
+,{"stream_name":"stderr","time":14.931126174,"data":"    raise FileNotFoundError(f\"Required Kaggle dataset not attached: {tokens}\")\n"}
+,{"stream_name":"stderr","time":14.931138559,"data":"FileNotFoundError: Required Kaggle dataset not attached: ('chest', 'xray', 'pneumonia')\n"}
+,{"stream_name":"stderr","time":19.247316316,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":19.247346281,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":19.488423764,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":19.488453819,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":20.204217422,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":21.431051206,"data":"[NbConvertApp] Writing 348914 bytes to __results__.html\n"}
+]

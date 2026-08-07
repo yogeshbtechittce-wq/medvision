@@ -1,0 +1,73 @@
+[{"stream_name":"stdout","time":13.290585353,"data":"Device: cuda\n"}
+,{"stream_name":"stdout","time":13.291308778,"data":"\n"}
+,{"stream_name":"stdout","time":13.291322135,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":13.291327987,"data":"Training chest: ['Normal', 'Pneumonia', 'Tuberculosis']\n"}
+,{"stream_name":"stdout","time":13.291334628,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":87.942609084,"data":"Normal: 3500 images\n"}
+,{"stream_name":"stdout","time":87.966137354,"data":"Pneumonia: 3500 images\n"}
+,{"stream_name":"stdout","time":87.96761347099999,"data":"Tuberculosis: 700 images\n"}
+,{"stream_name":"stdout","time":88.14978199,"data":"Downloading: \"https://download.pytorch.org/models/densenet121-a639ec97.pth\" to /root/.cache/torch/hub/checkpoints/densenet121-a639ec97.pth\n"}
+,{"stream_name":"stderr","time":88.569634772,"data":"\r  0%|          | 0.00/30.8M [00:00\u003c?, ?B/s]\r 57%|█████▋    | 17.6M/30.8M [00:00\u003c00:00, 184MB/s]\r100%|██████████| 30.8M/30.8M [00:00\u003c00:00, 201MB/s]\n"}
+,{"stream_name":"stderr","time":88.652368059,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":88.652406079,"data":"    Found GPU0 Tesla P100-PCIE-16GB which is of cuda capability 6.0.\n"}
+,{"stream_name":"stderr","time":88.652411317,"data":"    Minimum and Maximum cuda capability supported by this version of PyTorch is\n"}
+,{"stream_name":"stderr","time":88.652429615,"data":"    (7.0) - (12.0)\n"}
+,{"stream_name":"stderr","time":88.652434949,"data":"    \n"}
+,{"stream_name":"stderr","time":88.652440057,"data":"  queued_call()\n"}
+,{"stream_name":"stderr","time":88.652445175,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":88.652450145,"data":"    Please install PyTorch with a following CUDA\n"}
+,{"stream_name":"stderr","time":88.652454664,"data":"    configurations:  12.6 following instructions at\n"}
+,{"stream_name":"stderr","time":88.652459097,"data":"    https://pytorch.org/get-started/locally/\n"}
+,{"stream_name":"stderr","time":88.652463529,"data":"    \n"}
+,{"stream_name":"stderr","time":88.652467665,"data":"  queued_call()\n"}
+,{"stream_name":"stderr","time":88.652599921,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":88.652610394,"data":"Tesla P100-PCIE-16GB with CUDA capability sm_60 is not compatible with the current PyTorch installation.\n"}
+,{"stream_name":"stderr","time":88.652615159,"data":"The current PyTorch install supports CUDA capabilities sm_70 sm_75 sm_80 sm_86 sm_90 sm_100 sm_120.\n"}
+,{"stream_name":"stderr","time":88.652619904,"data":"If you want to use the Tesla P100-PCIE-16GB GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/\n"}
+,{"stream_name":"stderr","time":88.652625153,"data":"\n"}
+,{"stream_name":"stderr","time":88.652629701,"data":"  queued_call()\n"}
+,{"stream_name":"stderr","time":89.817514718,"data":"\rchest 1/25:   0%|          | 0/257 [00:00\u003c?, ?it/s]\rchest 1/25:   0%|          | 0/257 [00:01\u003c?, ?it/s]\n"}
+,{"stream_name":"stderr","time":89.818423983,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":89.81844962,"data":"  File \"/kaggle/src/script.py\", line 403, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":89.818774032,"data":"    main()\n"}
+,{"stream_name":"stderr","time":89.818784789,"data":"  File \"/kaggle/src/script.py\", line 393, in main\n"}
+,{"stream_name":"stderr","time":89.81898566,"data":"    reports[modality] = train_one(\n"}
+,{"stream_name":"stderr","time":89.819023692,"data":"                        ^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":89.819035522,"data":"  File \"/kaggle/src/script.py\", line 322, in train_one\n"}
+,{"stream_name":"stderr","time":89.81923033,"data":"    for images, targets in tqdm(train_loader, desc=f\"{modality} {epoch}/{EPOCHS}\"):\n"}
+,{"stream_name":"stderr","time":89.819414271,"data":"                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":89.819429415,"data":"  File \"/usr/local/lib/python3.12/dist-packages/tqdm/std.py\", line 1181, in __iter__\n"}
+,{"stream_name":"stderr","time":89.820762796,"data":"    for obj in iterable:\n"}
+,{"stream_name":"stderr","time":89.820777802,"data":"               ^^^^^^^^\n"}
+,{"stream_name":"stderr","time":89.820801049,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torch/utils/data/dataloader.py\", line 741, in __next__\n"}
+,{"stream_name":"stderr","time":89.821152197,"data":"    data = self._next_data()\n"}
+,{"stream_name":"stderr","time":89.821165279,"data":"           ^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":89.821169812,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torch/utils/data/dataloader.py\", line 1548, in _next_data\n"}
+,{"stream_name":"stderr","time":89.821755584,"data":"    return self._process_data(data, worker_id)\n"}
+,{"stream_name":"stderr","time":89.821763751,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":89.82176798,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torch/utils/data/dataloader.py\", line 1586, in _process_data\n"}
+,{"stream_name":"stderr","time":89.822297932,"data":"    data.reraise()\n"}
+,{"stream_name":"stderr","time":89.822312282,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torch/_utils.py\", line 775, in reraise\n"}
+,{"stream_name":"stderr","time":89.823759493,"data":"    raise exception\n"}
+,{"stream_name":"stderr","time":89.823774164,"data":"PIL.UnidentifiedImageError: Caught UnidentifiedImageError in DataLoader worker process 0.\n"}
+,{"stream_name":"stderr","time":89.823778634,"data":"Original Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":89.823782212,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torch/utils/data/_utils/worker.py\", line 358, in _worker_loop\n"}
+,{"stream_name":"stderr","time":89.82378596,"data":"    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]\n"}
+,{"stream_name":"stderr","time":89.823789292,"data":"           ^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":89.823792644,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torch/utils/data/_utils/fetch.py\", line 54, in fetch\n"}
+,{"stream_name":"stderr","time":89.82379633,"data":"    data = [self.dataset[idx] for idx in possibly_batched_index]\n"}
+,{"stream_name":"stderr","time":89.823799914,"data":"            ~~~~~~~~~~~~^^^^^\n"}
+,{"stream_name":"stderr","time":89.823803362,"data":"  File \"/kaggle/src/script.py\", line 105, in __getitem__\n"}
+,{"stream_name":"stderr","time":89.823806794,"data":"    with Image.open(self.paths[index]) as image:\n"}
+,{"stream_name":"stderr","time":89.823810065,"data":"         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":89.823813383,"data":"  File \"/usr/local/lib/python3.12/dist-packages/PIL/Image.py\", line 3580, in open\n"}
+,{"stream_name":"stderr","time":89.823816899,"data":"    raise UnidentifiedImageError(msg)\n"}
+,{"stream_name":"stderr","time":89.823820418,"data":"PIL.UnidentifiedImageError: cannot identify image file '/kaggle/input/datasets/paultimothymooney/chest-xray-pneumonia/chest_xray/__MACOSX/chest_xray/train/PNEUMONIA/._person117_virus_223.jpeg'\n"}
+,{"stream_name":"stderr","time":89.823832705,"data":"\n"}
+,{"stream_name":"stderr","time":104.125689385,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":104.125726792,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":104.358663061,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":104.358690495,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":104.951385011,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":106.152803746,"data":"[NbConvertApp] Writing 350274 bytes to __results__.html\n"}
+]
